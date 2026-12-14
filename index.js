@@ -9,7 +9,7 @@ let warns = {};
 let pairingAsked = false;
 
 const matusi = ['mjinga','mpumbavu','kuma','mkundu','malaya','tombwa','shenzi'];
-const BOT_NUMBER = '255692287767';
+const BOT_NUMBER = '255784864466';
 
 async function startBot() {
   const { state, saveCreds } = await useMultiFileAuthState('auth');
@@ -39,7 +39,6 @@ async function startBot() {
       }
     }
 
-    // Omba Pairing Code kama bado hatujajiunga
     if (!sock.authState.creds.registered && !pairingAsked) {
       pairingAsked = true;
       try {
@@ -47,7 +46,7 @@ async function startBot() {
         const code = await sock.requestPairingCode(BOT_NUMBER);
         console.log('================ PAIRING CODE =================');
         console.log('CODE YAKO NI: ' + code);
-        console.log('Ingia WhatsApp ya 255692287767 > Linked Devices > Link a Device > Link with phone number instead > Weka hii code');
+        console.log('Ingia WhatsApp ya 255784864466 > Linked Devices > Link a Device > Link with phone number instead > Weka hii code');
         console.log('================================================');
       } catch (e) {
         console.log('Imeshindwa kupata code: ' + e.message);
